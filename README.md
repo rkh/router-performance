@@ -42,3 +42,7 @@ To add a router (or test against a custom path with `rake measure ROUTER=path/to
 This file needs to create `App`, a Rack application that has the correct number of routes defined. It should use `RouterPerformance::Generator` to do so.
 
 Optionally, a `Gemfile` can be added, which will be picked up automatically.
+
+## AI usage
+
+The ERB file for generating the HTML report has been created with the help of Claude Code. The rest of this project has been written by a human.
